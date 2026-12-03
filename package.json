@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.9",
-    "@iconify-json/simple-icons": "^1.2.104",
+    "@iconify-json/simple-icons": "^1.2.105",
     "@types/node": "^26.6.11",
     "browserslist": "^4.29.6",
     "cf": "1.0.0-rc.6",
