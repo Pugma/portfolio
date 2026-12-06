@@ -1,4 +1,5 @@
 minimumReleaseAge: 4320
+minimumReleaseAgeExcludePrune: true
 packageExtensions:
   # Match astro2tsx's emnapi core; the v2 runtime is incompatible with it.
   # Keep this scoped to astro2tsx rather than affecting peer resolution project-wide
