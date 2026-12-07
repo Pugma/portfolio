@@ -1,0 +1,23 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "npm": {
+    "rangeStrategy": "replace",
+    "toolSettings": {
+      "pnpmMinimumReleaseAgeExcludeSecurityUpdates": true
+    }
+  },
+  "packageRules": [
+    {
+      "matchManagers": ["npm"],
+      "matchPackageNames": ["@astrojs/cloudflare", "wrangler"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "cloudflare-runtime"
+    },
+    {
+      "matchManagers": ["npm"],
+      "matchPackageNames": ["!@astrojs/cloudflare", "!wrangler"],
+      "matchUpdateTypes": ["patch"],
+      "groupName": "patch-updates"
+    }
+  ]
+}
