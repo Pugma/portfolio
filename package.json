@@ -36,7 +36,7 @@
     "@iconify-json/simple-icons": "^1.2.105",
     "@types/node": "^26.6.11",
     "browserslist": "^4.29.6",
-    "cf": "1.0.0-rc.7",
+    "cf": "1.0.0",
     "lightningcss": "^1.33.0",
     "sharp": "^0.35.6",
     "wrangler": "^4.169.1"
