@@ -5,10 +5,10 @@ export default defineConfig({
     name: "portfolio",
     compatibilityDate: "2026-04-24",
     compatibilityFlags: ["nodejs_compat"],
+    workersDev: false,
+    previewUrls: false,
     observability: {
       enabled: true,
     },
-    workersDev: false,
-    previewUrls: false,
   },
 });
