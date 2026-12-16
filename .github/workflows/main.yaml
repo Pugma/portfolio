@@ -111,7 +111,7 @@ jobs:
         uses: actions/upload-artifact@v7.0.2
         with:
           name: lighthouse-site
-          path: dist/client/
+          path: .cloudflare/output/v1/
           if-no-files-found: error
 
   lighthouse:
