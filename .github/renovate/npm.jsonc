@@ -9,13 +9,13 @@
   "packageRules": [
     {
       "matchManagers": ["npm"],
-      "matchPackageNames": ["@astrojs/cloudflare", "wrangler"],
+      "matchPackageNames": ["@astrojs/cloudflare", "cf"],
       "matchUpdateTypes": ["minor", "patch"],
       "groupName": "cloudflare-runtime"
     },
     {
       "matchManagers": ["npm"],
-      "matchPackageNames": ["!@astrojs/cloudflare", "!wrangler"],
+      "matchPackageNames": ["!@astrojs/cloudflare", "!cf"],
       "matchUpdateTypes": ["patch"],
       "groupName": "patch-updates"
     }
