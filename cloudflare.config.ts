@@ -3,7 +3,7 @@ import { defineConfig } from "cf/config";
 export default defineConfig({
   worker: {
     name: "portfolio",
-    compatibilityDate: "2026-04-24",
+    compatibilityDate: "2026-12-08",
     compatibilityFlags: ["nodejs_compat"],
     workersDev: false,
     previewUrls: false,
