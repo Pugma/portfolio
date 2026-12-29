@@ -44,7 +44,11 @@ jobs:
         run: pnpm install --frozen-lockfile
 
       - name: Build project
-        run: pnpm build
+        env:
+          SITE_URL: ${{ vars.DEPLOY_URL }}
+        run: |
+          : "${SITE_URL:?DEPLOY_URL must be configured for production}"
+          pnpm build
 
       - name: Deploy to Production
         run: pnpm exec -- cf deploy --prebuilt
