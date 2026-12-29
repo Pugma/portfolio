@@ -32,7 +32,7 @@
     "typescript": "^6.0.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@iconify-json/simple-icons": "^1.2.105",
     "@types/node": "^26.6.11",
     "browserslist": "^4.29.6",
