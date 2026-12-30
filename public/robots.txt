@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://pugma.tech/sitemap-index.xml

@@ -20,7 +20,7 @@ export default defineConfig({
   },
 
   integrations: [icon({ include: {}, iconDir: "src/assets" }), sitemap()],
-  site: "https://pugma.tech",
+  site: process.env.SITE_URL,
 
   vite: {
     css: {
